@@ -20,8 +20,9 @@
   * @param titulo El nuevo título de la descripción.
   * @throws IllegalArgumentException Si titulo es null, está vacío o contiene sólo espacios.
 
-  */
- public void setTitulo (String titulo) throws IllegalArgumentException
+  */ ######
+
+ ###### public void setTitulo (String titulo) throws IllegalArgumentException
  {
    if (titulo == null || titulo.trim().equals(""))
    {
@@ -31,4 +32,4 @@
    {
        this.titulo = titulo;
    }
- }
+ } ######
