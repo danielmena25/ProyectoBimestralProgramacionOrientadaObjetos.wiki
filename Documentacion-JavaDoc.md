@@ -1,6 +1,6 @@
 # UNIVERSIDAD TECNICA PARTICULAR DE LOJA
 ### COMPUTACIÓN
-### Trabajo realizado por: Adrián Alessandro Rivera Cueva, Carlos Daniel Escudero Mena.
+### TRABAJO REALIZADO POR: Adrián Alessandro Rivera Cueva, Carlos Daniel Escudero Mena.
 |      Tag      |   Descripción   |     Uso      |     Versión  |
 | ------------- | -------------   | ------------ | ------------ |
 |    @author    | Nombre del desarrollador | nombre_autor | 1.0 |
