@@ -26,5 +26,7 @@ Documentar un proyecto es algo fundamental de cara a su futuro mantenimiento. Cu
 * Nombre de la clase, descripción general, número de versión, nombre de autores.
 * Documentación de cada constructor o método (especialmente los públicos) incluyendo: nombre del constructor o método, tipo de retorno, nombres y tipos de parámetros si los hay, descripción general, descripción de parámetros (si los hay), descripción del valor que devuelve.
 
+Las variables de instancia o de clase no se suelen documentar  a nivel de javadoc.
+Para generar la documentación de un proyecto automáticamente hemos de seguir unas normas a la hora de realizar los comentarios dentro del mismo. Si las hemos seguido, en BlueJ disponemos de la opción del menú Tools --> Project Documentation, que nos abre la documentación del proyecto en un navegador web.
 
 
