@@ -12,24 +12,4 @@
 |    @since     | Especifica la versión del producto | 	indicativo numerico | 1.2 |
 |    @serial    | Describe el significado del campo y sus valores aceptables. Otras formas válidas son @serialField y @serialData | campo_descripcion | 1.2 |
 |    @deprecated | Indica que el método o clase es antigua y que no se recomienda su uso porque posiblemente desaparecerá en versiones posteriores | descripción | 1.0 |
-###### /**
-  * Inserta un título en la clase descripción.
-  * Al ser el título obligatorio, si es nulo o vacío se lanzará
-  * una excepción.
-  *
-  * @param titulo El nuevo título de la descripción.
-  * @throws IllegalArgumentException Si titulo es null, está vacío o contiene sólo espacios.
-
-  */ ######
-
- ###### public void setTitulo (String titulo) throws IllegalArgumentException
- {
-   if (titulo == null || titulo.trim().equals(""))
-   {
-       throw new IllegalArgumentException("El título no puede ser nulo o vacío");
-   }
-   else
-   {
-       this.titulo = titulo;
-   }
- } ######
+![](file:///var/folders/tn/5n6px11n1wzb9dy0s6j_0rm40000gn/T/TemporaryItems/NSIRD_screencaptureui_QyWg1T/Captura%20de%20Pantalla%202021-06-01%20a%20la(s)%2016.42.48.png)
