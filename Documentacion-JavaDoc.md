@@ -13,6 +13,7 @@
 |    @serial    | Describe el significado del campo y sus valores aceptables. Otras formas válidas son @serialField y @serialData | campo_descripcion | 1.2 |
 |    @deprecated | Indica que el método o clase es antigua y que no se recomienda su uso porque posiblemente desaparecerá en versiones posteriores | descripción | 1.0 |
 
+# EJEMPLO: 
 <img width="798" alt="Captura de Pantalla 2021-06-01 a la(s) 16 47 32" src="https://user-images.githubusercontent.com/56032735/120394462-103cd700-c2f9-11eb-889f-366f6ac5cbf4.png">
 
 
