@@ -1,6 +1,6 @@
 # UNIVERSIDAD TECNICA PARTICULAR DE LOJA
 ### COMPUTACIÓN
-### Trabajo realizo por: Adrián Alessandro Rivera Cueva, Carlos Daniel Escudero Mena.
+### Trabajo realizado por: Adrián Alessandro Rivera Cueva, Carlos Daniel Escudero Mena.
 |      Tag      |   Descripción   |     Uso      |     Versión  |
 | ------------- | -------------   | ------------ | ------------ |
 |    @author    | Nombre del desarrollador | nombre_autor | 1.0 |
@@ -17,6 +17,14 @@
 <img width="798" alt="Captura de Pantalla 2021-06-01 a la(s) 16 47 32" src="https://user-images.githubusercontent.com/56032735/120394462-103cd700-c2f9-11eb-889f-366f6ac5cbf4.png">
 
 ### DOCUMENTAR PROYECTOS JAVA CON JAVADOC
+
+Documentar un proyecto es algo fundamental de cara a su futuro mantenimiento. Cuando programamos una clase, debemos generar documentación lo suficientemente detallada sobre ella como para que otros programadores sean capaces de usarla sólo con su interfaz. No debe existir necesidad de leer o estudiar su implementación, lo mismo que nosotros para usar una clase del API Java no leemos ni estudiamos su código fuente.
+
+<img width="109" alt="Captura de Pantalla 2021-06-01 a la(s) 16 53 17" src="https://user-images.githubusercontent.com/56032735/120394983-dddfa980-c2f9-11eb-9bdf-cabfb9934f10.png">
+
+### VEAMOS EN PRIMER LUGAR QUE SE DEBE INCLUIR AL DOCUMENTAR UNA CLASE:
+* Nombre de la clase, descripción general, número de versión, nombre de autores.
+* Documentación de cada constructor o método (especialmente los públicos) incluyendo: nombre del constructor o método, tipo de retorno, nombres y tipos de parámetros si los hay, descripción general, descripción de parámetros (si los hay), descripción del valor que devuelve.
 
 
 
