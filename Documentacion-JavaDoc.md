@@ -1,6 +1,11 @@
 # UNIVERSIDAD TECNICA PARTICULAR DE LOJA
 ### COMPUTACIÓN
 ### TRABAJO REALIZADO POR: Adrián Alessandro Rivera Cueva, Carlos Daniel Escudero Mena.
+Javadoc es una utilidad de Oracle para la generación de documentación de APIs en formato HTML a partir de código fuente Java. Javadoc es el estándar de la industria para documentar clases de Java. La mayoría de los IDEs los generan automáticamente.
+
+Javadoc también proporciona una API para crear doclets y taglets, que le permite analizar la estructura de una aplicación Java. Así es como JDiff puede generar informes de lo que ha cambiado entre dos versiones de una API.
+
+
 |      Tag      |   Descripción   |     Uso      |     Versión  |
 | ------------- | -------------   | ------------ | ------------ |
 |    @author    | Nombre del desarrollador | nombre_autor | 1.0 |
