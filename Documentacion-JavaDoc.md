@@ -39,4 +39,5 @@ Para generar la documentación de un proyecto automáticamente hemos de seguir u
 
 En NetBeans para generar la documentación se debe hacer clic derecho sobre el proyecto y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
 
+
 En IntelliJ debes hacer clic en la pestaña de Tools y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
