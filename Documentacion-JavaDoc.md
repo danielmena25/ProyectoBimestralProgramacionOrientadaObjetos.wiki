@@ -1,6 +1,6 @@
 # UNIVERSIDAD TECNICA PARTICULAR DE LOJA
 ### COMPUTACIÓN
-### TRABAJO REALIZADO POR: Adrián Alessandro Rivera Cueva, Carlos Daniel Escudero Mena.
+### TRABAJO REALIZADO POR: #### Adrián Alessandro Rivera Cueva, Carlos Daniel Escudero Mena.
 ### JAVADOC
 Javadoc es una utilidad de Oracle para la generación de documentación de APIs en formato HTML a partir de código fuente Java. Javadoc es el estándar de la industria para documentar clases de Java. La mayoría de los IDEs los generan automáticamente.
 
@@ -36,4 +36,6 @@ Las variables de instancia o de clase no se suelen documentar  a nivel de javado
 
 Para generar la documentación de un proyecto automáticamente hemos de seguir unas normas a la hora de realizar los comentarios dentro del mismo. Si las hemos seguido, en BlueJ disponemos de la opción del menú Tools --> Project Documentation, que nos abre la documentación del proyecto en un navegador web.
 
+En NetBeans para generar la documentación se debe hacer clic derecho sobre el proyecto y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
 
+En IntelliJ debes hacer clic en la pestaña de Tools y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
