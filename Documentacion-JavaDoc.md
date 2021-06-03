@@ -37,7 +37,24 @@ Las variables de instancia o de clase no se suelen documentar  a nivel de javado
 
 Para generar la documentación de un proyecto automáticamente hemos de seguir unas normas a la hora de realizar los comentarios dentro del mismo. Si las hemos seguido, en BlueJ disponemos de la opción del menú Tools --> Project Documentation, que nos abre la documentación del proyecto en un navegador web.
 
+![](https://assignment.essayshark.com/blog/wp-content/uploads/2017/02/12341234.png)
+
 En NetBeans para generar la documentación se debe hacer clic derecho sobre el proyecto y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
 
+![](https://i.stack.imgur.com/JcgEJ.png)
 
 En IntelliJ debes hacer clic en la pestaña de Tools y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
+
+![](https://programmerclick.com/images/213/46fcce933724e76953e385d56ea39cdd.JPEG)
+
+En Sun ONE Studio debes hacer clic en la pestaña de Tools y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
+
+![](https://www.adictosaltrabajo.com/wp-content/uploads/tutorial-data/javadoc/javado2.jpg)
+
+En Eclipse para generar la documentación se debe hacer clic en Project y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
+
+![](http://2.bp.blogspot.com/-whDUXtxBxVU/T6u94NYwZoI/AAAAAAAAAIg/41yv5KefyCk/s1600/javadoc.JPG)
+
+En Android Studio debes hacer clic en la pestaña de Tools y hacer clic en Generate JavaDoc, que nos abre la documentación del proyecto en un navegador web.
+
+![](https://i.stack.imgur.com/D0Q43.png)
